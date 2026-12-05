@@ -43,9 +43,9 @@
   const purchaseKey = attempt.id ? 'rg_purchase_tracked_' + attempt.id : '';
   if (callbackReturn && attempt.id && attemptIsRecent && !localStorage.getItem(purchaseKey)) {
     localStorage.setItem(purchaseKey, '1');
-    const eventData = { value: 47.90, currency: 'BRL', content_name: 'Reunião Garantida', criativo: creative, utm_content: attribution.utm_content || creative };
+    const eventData = { value: 58.90, currency: 'BRL', content_name: 'Reunião Garantida', criativo: creative, utm_content: attribution.utm_content || creative };
     if (window.fbq) fbq('track', 'Purchase', eventData, { eventID: attempt.id });
-    if (window.gtag) gtag('event', 'purchase', { transaction_id: attempt.id, currency: 'BRL', value: 47.90, creative_name: creative, utm_content: attribution.utm_content || creative, items: [{ item_name: 'Reunião Garantida', price: 47.90, quantity: 1 }] });
+    if (window.gtag) gtag('event', 'purchase', { transaction_id: attempt.id, currency: 'BRL', value: 58.90, creative_name: creative, utm_content: attribution.utm_content || creative, items: [{ item_name: 'Reunião Garantida', price: 58.90, quantity: 1 }] });
     localStorage.removeItem('rg_pending_purchase');
   }
   function entrar() {
